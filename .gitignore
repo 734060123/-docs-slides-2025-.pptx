@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg*
+.Python
+.venv/
+venv/
+ENV/
+.env
+
+# MacOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Build artifacts
+build/
+dist/
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Do not ignore PPTX deliverables
+# (ensure documentation files are committed)
