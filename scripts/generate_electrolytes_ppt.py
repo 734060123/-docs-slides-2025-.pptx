@@ -25,18 +25,7 @@ def set_title(text_frame, text, font_size=36, color=PRIMARY, bold=True):
 
 
 def add_footer(slide, text=None):
-    text = text or f"内部培训 | 检验科 | {datetime.now().strftime('%Y-%m')}"
-    left = Inches(0.4)
-    top = SLIDE_H - Inches(0.5)
-    width = SLIDE_W - Inches(0.8)
-    height = Inches(0.3)
-    box = slide.shapes.add_textbox(left, top, width, height)
-    tf = box.text_frame
-    tf.clear()
-    p = tf.paragraphs[0]
-    p.text = text
-    p.font.size = Pt(10)
-    p.font.color.rgb = GRAY
+    return
 
 
 def add_title_slide(prs):
